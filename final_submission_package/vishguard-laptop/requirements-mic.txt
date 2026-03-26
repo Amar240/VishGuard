@@ -1,0 +1,7 @@
+# Optional mic + transcription dependencies.
+# Install only if you want --mic mode.
+numpy>=1.26,<2.1
+sounddevice>=0.5.1
+scipy>=1.13,<1.15
+faster-whisper>=1.1.1
+openai-whisper>=20240930
